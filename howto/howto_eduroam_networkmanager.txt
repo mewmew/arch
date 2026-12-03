@@ -1,0 +1,13 @@
+nmcli connection add \
+  type wifi \
+  con-name "eduroam" \
+  ssid "eduroam" \
+  wifi-sec.key-mgmt "wpa-eap" \
+  wifi-sec.pairwise "ccmp" \
+  wifi-sec.group "ccmp,tkip" \
+  802-1x.eap "peap" \
+  802-1x.phase2-auth "mschapv2" \
+  802-1x.ca-cert "/home/u/.wireless/ca.pem" \
+  802-1x.identity "xxx" \
+  802-1x.altsubject-matches "DNS:eduroam.lan.kth.se;DNS:radius-wpa-1.lan.kth.se" \
+  802-1x.password "xxx"
